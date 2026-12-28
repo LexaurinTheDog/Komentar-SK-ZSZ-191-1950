@@ -316,6 +316,11 @@ Odsek 2 ukladá súdu (resp. inému orgánu v konaní o uplatnení alebo vymáha
 
 Príklad: Spotrebiteľ podpíše vlastnú zmenku na zabezpečenie úveru s neprijateľnými podmienkami a veriteľ ju indosuje tretej osobe. Súd v konaní tretej osoby z úradnej povinnosti skúma, či je nárok z úveru v súlade s ochranou spotrebiteľa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/3/2020](https://obcan.justice.sk/content/public/item/bebdff36-9994-442a-ad5d-0b002cad4f21) — 5. 3. 2020, rozhodnutie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-3-2020.md)
+  > „Za nedôvodnú považoval dovolací súd aj námietku žalovanej, týkajúcu sa nesprávneho a nezákonného aplikovania čl. I § 17 zákona č. 191/1950 Zb. Dovolací súd poukazuje na odôvodnenie rozhodnutia odvolacieho súdu, v ktorom odvolací súd konštatoval, že žalovanej neprislúcha ochrana pred zneužívaním spotrebiteľskej zmenky, keďže záväzok žalovanej nevznikol v súvislosti so spotrebiteľskou zmluvou, ale vznikol ex lege z titulu garančného účinku indosamentu. Keďže žalovaná spotrebiteľom nie je, bolo by v príkrom rozpore s dobrými mravmi, pokiaľ by sa úspešne domáhala nárokov na právnu ochranu, aké prislúchajú len subjektom, ktorí sú spotrebiteľmi.“
+
 ### § 18.
 
 **Znenie predpisu:**

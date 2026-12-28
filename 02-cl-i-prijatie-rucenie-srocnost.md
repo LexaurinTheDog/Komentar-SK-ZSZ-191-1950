@@ -216,6 +216,16 @@ Odsek 3 upravuje regres: ručiteľ, ktorý zmenku zaplatí, nadobúda práva zo 
 
 Príklad: T ručí za indosanta U. Po zaplatení môže T žiadať plnenie od U, od indosantov pred U, od vystaviteľa a od akceptanta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/13/2022](https://obcan.justice.sk/content/public/item/7d79f753-9deb-49e9-8e20-324c3f35006f) — 14. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-13-2022.md)
+  > „Aj zmenkový ručiteľ je zmenkovým dlžníkom, na ktorého sa vzťahuje špeciálna úprava čl. I § 32 ZZŠ, podľa ktorej je zmenkový ručiteľ zaviazaný ako ten, za koho sa zaručil. Súdy oboch inštancií preto správne rozhodli, keď v zmysle zákona zmenkového a šekového, ako aj ustálenej judikatúry dovolacieho súdu dospeli k záveru, že zmenkový ručiteľ (avalista) môže vznášať voči majiteľovi zmenky len také kauzálne námietky, ktoré sa zakladajú na jeho vlastnom vzťahu k majiteľovi zmenky, vyplývajúce z ich mimozmenkových vzťahov, pričom nemôže vznášať voči majiteľovi zmenky kauzálne námietky, ktoré by inak prislúchali vystaviteľovi vlastnej zmenky (tomu, za koho sa zaručil).“
+- *NS SR* [5ObdoZ/1/2025](https://obcan.justice.sk/content/public/item/7cbeab9f-0692-477c-85ee-63922d46162d) — 29. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5ObdoZ-1-2025.md)
+  > „zmenkové ručenie je zabezpečovacím vzťahom, v ktorom zmenkový ručiteľ vyznačí svoj záväzok popri inej zmenkovo zaviazanej osobe. Záväzok ručiteľa je akcesorický vo vzťahu ku zmenke ako listine a zabezpečuje splnenie pohľadávky zo zmenkového záväzku, pričom zmenkový ručiteľ je zaviazaný rovnako ako dlžník.“
+  >
+  > „Podľa § 32 ods. 2 zákona č. 191/1950 Zb. (zákon zmenkový a šekový) záväzok zmenkového ručiteľa je platný aj vtedy, ak záväzok, za ktorý sa zaručil, je neplatný z iného dôvodu, než pre vadu formy. Z citovaného ustanovenia vyplýva, že záväzok zmenkového ručiteľa je nezávislý na záväzku dlžníka. Aj v prípade, ak by sa dlžník zbavil svojej povinnosti, vyplývajúcej zo zmenky preukázaním námietok, môže sa zmenkový veriteľ úspešne domôcť plnenia voči ručiteľovi.“
+  *Poznámka:* Najvyšší súd tu preberá závery svojho skoršieho rozsudku sp. zn. 3Obo/362/2005.
+
 #### Piaty diel. — SROČNOSŤ ZMENKY.
 
 ### § 33.

@@ -35,7 +35,7 @@ Zákon sa člení na tri články a prechodné a záverečné ustanovenia:
 
 ## Metóda
 
-Doslovné znenie zákona bolo prevzaté strojovo z oficiálneho portálu Slov-Lex (uložené HTML s kontrolným súčtom SHA-256, automaticky overená zhoda). Podnadpisy ôsmeho a deviateho dielu prvej časti čl. I (napríklad „Prijatie pre česť“, „Rovnopisy“), ktoré sú v zdroji zapísané ako číslované body, sú v komentári spracované ako štruktúrne nadpisy. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára; iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon. Dobové pojmy (napríklad miestny národný výbor, exekučná likvidácia, Československá republika) sa citujú tak, ako ich obsahuje platné znenie, a v komentári sa vykladajú s ohľadom na ich funkciu.
+Doslovné znenie zákona bolo prevzaté strojovo z oficiálneho portálu Slov-Lex (uložené HTML s kontrolným súčtom SHA-256, automaticky overená zhoda). Podnadpisy ôsmeho a deviateho dielu prvej časti čl. I (napríklad „Prijatie pre česť“, „Rovnopisy“), ktoré sú v zdroji zapísané ako číslované body, sú v komentári spracované ako štruktúrne nadpisy. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára; iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon. Dobové pojmy (napríklad miestny národný výbor, exekučná likvidácia, Československá republika) sa citujú tak, ako ich obsahuje platné znenie, a v komentári sa vykladajú s ohľadom na ich funkciu.
 
 ## Licencia
 
