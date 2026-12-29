@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [191/1950 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1950/191/)
 
-Vyťažené boli 4 judikatúrne tézy z 3 miestnych rozhodnutí.
+Vyťažených bolo 5 judikatúrnych téz z 4 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -32,3 +32,8 @@ Vyťažené boli 4 judikatúrne tézy z 3 miestnych rozhodnutí.
   > „Z čl. I § 17 ods. 1 ZZŠ však vyplýva, že ten kto je žalovaný zo zmenky, nemôže robiť majiteľovi námietky, ktoré sa zakladajú na jeho vlastných vzťahoch voči vystaviteľovi alebo k predošlým majiteľom, okrem, ak majiteľ pri nadobúdaní zmenky konal vedome na škodu dlžníka. Citované ustanovenie, ktoré sa týka cudzej zmenky, sa podľa čl. I § 77 ods. 1 ZZŠ aplikuje aj v prípade zmenky vlastnej, kde vystaviteľ zmenky dáva bezpodmienečný sľub, že za zmenku zaplatí.“
   >
   > „Na to, aby vznikol platný ručiteľský záväzok žalovaného avalistu z vlastnej zmenky postačovalo, že žalovaný zmenku podpísal ako zmenkový ručiteľ a týmto podpisom sa stal samostatným dlžníkom (nezávislým od vystaviteľa zmenky), ktorý sa majiteľovi zmenky zaručil, že za zmenku zaplatí a podľa čl. I § 32 v spojení s § 77 ods. 3 ZZŠ sa stal zaviazaný rovnako ako ten, za koho sa zaručil“
+
+### [§ 79.](05-cl-i-vlastna-zmenka-doplnujuce-medzinarodne.md)
+
+- *NS SR* [5Sžnč/4/2012](judikatura/NS-SR-5Sžnč-4-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/05e8b51c-b7f2-449e-9c47-29d6d113807a)) — 28. 9. 2012, uznesenie, citovaná pasáž
+  > „Napriek tomu dáva najvyšší súd navrhovateľovi opätovne do pozornosti, že pasívna procesná legitimácia orgánu verejnej správy je procesnou podmienkou konania, ktorá nebola splnená, pretože súd (a ani jeho predseda) pri svojej rozhodovacej činnosti (teda aj pri vykonaní zmenkového protestu) nie je orgánom verejnej správy. Na prípadnú nečinnosť súdu nie je možné aplikovať ustanovenie § 250t OSP, ktoré upravuje konanie proti nečinnosti orgánu verejnej správy.“

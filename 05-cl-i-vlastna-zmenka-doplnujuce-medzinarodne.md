@@ -121,6 +121,12 @@ Na protest pri šeku sa podľa čl. II uplatňujú obdobné doplňujúce predpis
 
 Príklad: Majiteľ zmenky, ktorá nebola zaplatená, požiada notára, aby v lehote podľa § 44 ods. 3 čl. I vyzval akceptanta na zaplatenie a o výsledku spísal protest.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžnč/4/2012](https://obcan.justice.sk/content/public/item/05e8b51c-b7f2-449e-9c47-29d6d113807a) — 28. 9. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžnč-4-2012.md)
+  > „Napriek tomu dáva najvyšší súd navrhovateľovi opätovne do pozornosti, že pasívna procesná legitimácia orgánu verejnej správy je procesnou podmienkou konania, ktorá nebola splnená, pretože súd (a ani jeho predseda) pri svojej rozhodovacej činnosti (teda aj pri vykonaní zmenkového protestu) nie je orgánom verejnej správy. Na prípadnú nečinnosť súdu nie je možné aplikovať ustanovenie § 250t OSP, ktoré upravuje konanie proti nečinnosti orgánu verejnej správy.“
+  *Poznámka:* Rozhodnutie vychádza z Občianskeho súdneho poriadku; konanie proti nečinnosti orgánu verejnej správy dnes upravuje Správny súdny poriadok.
+
 ### § 80.
 
 **Znenie predpisu:**
