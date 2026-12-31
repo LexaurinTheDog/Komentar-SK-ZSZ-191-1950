@@ -34,6 +34,14 @@ Vlastná zmenka je v súčasnej praxi bežnejšia než cudzia, najmä ako zabezp
 
 Príklad: Listina „Za túto vlastnú zmenku zaplatím 1. 9. 2027 v Trnave spoločnosti P1 sumu 8 000 eur. V Trnave 1. 3. 2026, podpis Q1“ obsahuje všetky náležitosti vlastnej zmenky.
 
+**Čl. I § 75 bod 7. Podpis vystaviteľa pri komanditnej spoločnosti.** Pri zisťovaní, kto konal za vystaviteľa vlastnej zmenky, najvyšší súd rozlíšil plnomocenstvo od komanditnej spoločnosti a plnomocenstvo od jej komplementára. V posudzovanej veci splnomocnil podpisujúcu osobu komplementár, ktorý bol právnickou osobou a jediným štatutárnym orgánom vystaviteľa. Súd preto posúdil podpis ako priame konanie komanditnej spoločnosti. Podrobnejšie pozri [čl. III § 3](09-cl-iii-spolocne-prechodne-zaverecne.md#judex-iii-3).
+
+*NS SR, rozsudok z 29. januára 2019, [5Obdo/38/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133036), ECLI:SK:NSSR:2019:1510899949.1, výrok a body 49 až 56.*
+
+Ústavný súd odmietol následnú sťažnosť ako zjavne neopodstatnenú. Pri posúdení náležitostí vlastnej zmenky ani pri uplatnení koncentrácie konania nezistil svojvôľu.
+
+*ÚS SR, uznesenie z 3. júla 2019, [II. ÚS 181/2019](https://www.ustavnysud.sk/docDownload/c5660830-4245-42e1-ac39-c5b7fa6646ce), ECLI:SK:USSR:2019:2.US.181.2019.1, výrok a body 2 a 6.1 až 6.3.*
+
 ### § 76.
 
 **Znenie predpisu:**
@@ -82,6 +90,14 @@ Príklad: Vlastná zmenka nesie na rube indosament s doložkou „bez postihu“
   > „Z čl. I § 17 ods. 1 ZZŠ však vyplýva, že ten kto je žalovaný zo zmenky, nemôže robiť majiteľovi námietky, ktoré sa zakladajú na jeho vlastných vzťahoch voči vystaviteľovi alebo k predošlým majiteľom, okrem, ak majiteľ pri nadobúdaní zmenky konal vedome na škodu dlžníka. Citované ustanovenie, ktoré sa týka cudzej zmenky, sa podľa čl. I § 77 ods. 1 ZZŠ aplikuje aj v prípade zmenky vlastnej, kde vystaviteľ zmenky dáva bezpodmienečný sľub, že za zmenku zaplatí.“
   >
   > „Na to, aby vznikol platný ručiteľský záväzok žalovaného avalistu z vlastnej zmenky postačovalo, že žalovaný zmenku podpísal ako zmenkový ručiteľ a týmto podpisom sa stal samostatným dlžníkom (nezávislým od vystaviteľa zmenky), ktorý sa majiteľovi zmenky zaručil, že za zmenku zaplatí a podľa čl. I § 32 v spojení s § 77 ods. 3 ZZŠ sa stal zaviazaný rovnako ako ten, za koho sa zaručil“
+
+<a name="judex-i-77"></a>
+
+**Judikatúra — Vlastná zmenka**
+
+Pri vlastnej zmenke treba rozlíšiť námietku nesprávneho vyplnenia pôvodne neúplnej listiny podľa odseku 2 a otázku samostatného záväzku avalistu podľa odseku 3. K dôkaznému bremenu pozri [čl. I § 10](01-cl-i-vystavenie-forma-indosament.md#judex-i-10) a k postaveniu avalistu [čl. I § 32](02-cl-i-prijatie-rucenie-srocnost.md#judex-i-32).
+
+*ÚS SR, [III. ÚS 603/2017](https://www.ustavnysud.sk/docDownload/9f6da8d3-1e87-4da9-bf92-48564ab7a40a), nález z 27. 3. 2018, body 33 a 42 až 43. NS SR, [5ObdoZ/1/2025](https://obcan.justice.sk/content/public/item/7cbeab9f-0692-477c-85ee-63922d46162d), rozsudok z 29. 7. 2025, bod 91.*
 
 ### § 78.
 

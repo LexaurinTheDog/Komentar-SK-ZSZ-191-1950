@@ -58,6 +58,12 @@ Ustanovenie dopĺňa úpravu konania bez oprávnenia (§ 8 čl. I, § 11 čl. II
 
 Príklad: Manželka podpíše zmenku menom svojho manžela. Prejav je neplatný; manžel zaviazaný nie je. Správne by bolo podpísať „J. Nováková v zastúpení P. Nováka“ na základe písomnej plnej moci.
 
+<a name="judex-iii-3"></a>
+
+**Čl. III § 3. Kto udelil plnomocenstvo?** Najvyšší súd nepodriadil podpis vlastnej zmenky pravidlám pre podpis zmocnenca vystaviteľa. Fyzická osoba bola splnomocnená konať v mene právnickej osoby, ktorá bola komplementárom vystaviteľa. Komplementár tým vykonával svoju pôsobnosť štatutárneho orgánu komanditnej spoločnosti. Súd zároveň zdôraznil, že podľa pravidiel koncentrácie platných pre prejednávanú vec bola námietka rozporu podpisu s čl. III § 3 vznesená až v odvolaní oneskorene.
+
+*NS SR, rozsudok z 29. januára 2019, [5Obdo/38/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133036), ECLI:SK:NSSR:2019:1510899949.1, výrok a body 49 až 56.*
+
 ### § 3a
 
 **Znenie predpisu:**

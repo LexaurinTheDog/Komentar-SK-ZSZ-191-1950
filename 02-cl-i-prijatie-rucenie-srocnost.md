@@ -198,6 +198,14 @@ Odsek 4 vyžaduje, aby vyhlásenie uvádzalo, za koho sa ručenie preberá. Ak t
 
 Príklad: Na líci zmenky pod podpisom vystaviteľa je podpis tretej osoby S bez textu. S je zmenečným ručiteľom za vystaviteľa. Ak by S chcel ručiť za akceptanta, musí to výslovne uviesť.
 
+<a name="judex-i-31"></a>
+
+**Judikatúra — Podpis pri okraji zmenky**
+
+Najvyšší súd skúmal, či bolo z listiny zrejmé, že podpis patrí k ručiteľskému vyhláseniu. Doložka „per aval“, označenie avalistu, dátum a podpis boli na tej istej listine bezprostredne vedľa zmenkového textu. Súvislosť vyhlásenia s celou zmenkou bola jednoznačná. Dodatočné samostatné orámovanie doložky preto v tomto prípade nezabránilo vzniku ručenia. Pri inej listine treba znovu posúdiť konkrétne usporiadanie jej obsahu.
+
+*NS SR, [5ObdoZ/1/2025](https://obcan.justice.sk/content/public/item/7cbeab9f-0692-477c-85ee-63922d46162d), rozsudok z 29. 7. 2025, ECLI:SK:NSSR:2025:1513226380.1, body 100 až 105.*
+
 ### § 32.
 
 **Znenie predpisu:**
@@ -225,6 +233,22 @@ Príklad: T ručí za indosanta U. Po zaplatení môže T žiadať plnenie od U,
   >
   > „Podľa § 32 ods. 2 zákona č. 191/1950 Zb. (zákon zmenkový a šekový) záväzok zmenkového ručiteľa je platný aj vtedy, ak záväzok, za ktorý sa zaručil, je neplatný z iného dôvodu, než pre vadu formy. Z citovaného ustanovenia vyplýva, že záväzok zmenkového ručiteľa je nezávislý na záväzku dlžníka. Aj v prípade, ak by sa dlžník zbavil svojej povinnosti, vyplývajúcej zo zmenky preukázaním námietok, môže sa zmenkový veriteľ úspešne domôcť plnenia voči ručiteľovi.“
   *Poznámka:* Najvyšší súd tu preberá závery svojho skoršieho rozsudku sp. zn. 3Obo/362/2005.
+
+<a name="judex-i-32"></a>
+
+**Judikatúra — Vlastné námietky avalistu**
+
+Najvyšší súd odlíšil postavenie avalistu ako samostatného dlžníka od bežného občianskoprávneho ručenia. Avalista nemohol bez ďalšieho prevziať námietky zmenkového dlžníka. Jeho vlastnú námietku spotrebiteľského postavenia súd skúmal podľa vzťahu ku konkrétnemu obchodu. Pri podpise blankozmenky bol konateľom aj spoločníkom dlžníckej spoločnosti a podpis súvisel s výkonom jeho funkcie. V tejto veci mu preto súd spotrebiteľskú ochranu nepriznal.
+
+Najvyšší súd odmietol dovolanie v časti smerujúcej proti výrokom o odmietnutí odvolania a o zamietnutí návrhu na prerušenie odvolacieho konania. Vo zvyšnej časti dovolanie zamietol. K forme ručenia pozri [čl. I § 31](#judex-i-31).
+
+*NS SR, [5ObdoZ/1/2025](https://obcan.justice.sk/content/public/item/7cbeab9f-0692-477c-85ee-63922d46162d), rozsudok z 29. 7. 2025, ECLI:SK:NSSR:2025:1513226380.1, výroky I a II a body 83 až 91.*
+
+**Vznik ručenia a dohoda o námietkach.** V spore o vlastnú zmenku najvyšší súd odlíšil dve otázky. Na vznik záväzku v posudzovanom prípade stačil podpis žalovaného na zmenke ako ručiteľa. Osobitnú dohodu s majiteľkou zmenky na tento účel nepotreboval. Ak však chcel proti nej úspešne uplatniť kauzálne námietky, musel tvrdiť a preukázať dohodu, ktorá mu to umožňovala práve pri žalovanej zmenke.
+
+Žalovaný sa odvolával na článok 6.2 licenčnej zmluvy. Podľa skutkových zistení nižších súdov sa toto dojednanie nevzťahovalo na zmenku zo 14. augusta 2009. Dovolacia otázka vychádzala z iného skutkového predpokladu. Najvyšší súd preto dovolanie odmietol podľa § 447 písm. f) CSP bez vecného prieskumu napadnutého rozhodnutia.
+
+*NS SR, uznesenie z 14. decembra 2023, [1Obdo/13/2022](https://obcan.justice.sk/content/public/item/7d79f753-9deb-49e9-8e20-324c3f35006f), ECLI:SK:NSSR:2023:5111229720.1, výrok I a body 29, 32, 35 až 38 a 41.*
 
 #### Piaty diel. — SROČNOSŤ ZMENKY.
 
