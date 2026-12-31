@@ -184,6 +184,26 @@ Dôkazné bremeno o obsahu vyplňovacej dohody a o tom, že ju vyplňujúci poru
 
 Príklad: Dlžník podpíše blankozmenku bez sumy na zabezpečenie úveru 3 000 eur. Veriteľ ju vyplní na 30 000 eur a indosuje tretej osobe. Voči dobromyseľnému indosatárovi dlžník nemôže namietať prekročenie dohody; voči veriteľovi áno.
 
+<a name="judex-i-10"></a>
+
+**Judikatúra — Čo treba preukázať pri námietke nesprávneho vyplnenia**
+
+> „Dôkazné bremeno na preukázanie skutočnosti, že majiteľ zmenky zmenku vyplnil v rozpore s dohodou o vyplňovacom práve, je na dlžníkovi alebo osobe zaviazanej zo zmenky, ktorá uvedené tvrdenie v konaní vzniesla“
+
+Žalovaní tvrdili, že pôžička bola nižšia ako doplnená zmenková suma. Podľa ústavného súdu tým tvrdili existenciu konkrétneho záväzku, ktorú bolo možné dokazovať. Súdy vychádzali zo zhodných tvrdení žalovaných bez toho, aby objasnili existenciu a obsah dohody o vyplnení a jej porušenie. Ústavný súd zrušil rozsudok najvyššieho súdu a vec mu vrátil.
+
+Pri prvom majiteľovi, ktorý bol sám účastníkom dohody, ústavný súd vyvodil zlomyseľnosť alebo hrubú nedbanlivosť už z preukázaného vyplnenia v rozpore s dohodou. Pri neskoršom nadobúdateľovi sa skúma jeho konanie pri nadobudnutí zmenky. Pozri aj [čl. I § 77 ods. 2](05-cl-i-vlastna-zmenka-doplnujuce-medzinarodne.md#judex-i-77).
+
+*ÚS SR, [III. ÚS 603/2017](https://www.ustavnysud.sk/docDownload/9f6da8d3-1e87-4da9-bf92-48564ab7a40a), nález z 27. 3. 2018, ECLI:SK:USSR:2018:3.US.603.2017.1, výroky 1 a 2 a body 33 až 35, 42 až 46 a 52 až 53. Citovaná pasáž je z bodu 33.*
+
+**Kto smel zmenku doplniť.** V trestnom konaní súd odlíšil preukázaný podpis neúplnej zmenky od otázky, komu patrilo právo doplniť jej obsah. Doplnený text mal zodpovedať prejavu dlžníka pri vystavení. Pri rozporných výpovediach preto žiadal objasniť osobu majiteľa aj to, kto údaje skutočne vyplnil. Vec vrátil na nové prejednanie.
+
+*NS SR, uznesenie zo dňa 28. 10. 2015, [3To/4/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=162186), ECLI:SK:NSSR:2015:8111011521.2.*
+
+**Obsah dohody a nadobudnutie zmenky.** Súd pri posudzovaní trestnej zodpovednosti odlíšil oprávnenie doplniť listinu od možnosti namietať voči majiteľovi porušenie dohody. Pri námietke pripomenul výnimku zlomyseľného nadobudnutia alebo hrubej nedbanlivosti pri nadobudnutí. V tejto veci zistil oprávnenie konkrétnej osoby na sumu tri milióny Sk, kým prevádzaná zmenka znela na desať miliónov Sk a obsahovala iné údaje o účastníkoch.
+
+*NS SR, rozsudok zo dňa 18. 4. 2018, [3To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138053), ECLI:SK:NSSR:2018:9017200124.1.*
+
 #### Druhý diel. — INDOSAMENT.
 
 ### § 11.
@@ -320,6 +340,16 @@ Príklad: Spotrebiteľ podpíše vlastnú zmenku na zabezpečenie úveru s nepri
 
 - *NS SR* [1Obdo/3/2020](https://obcan.justice.sk/content/public/item/bebdff36-9994-442a-ad5d-0b002cad4f21) — 5. 3. 2020, rozhodnutie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-3-2020.md)
   > „Za nedôvodnú považoval dovolací súd aj námietku žalovanej, týkajúcu sa nesprávneho a nezákonného aplikovania čl. I § 17 zákona č. 191/1950 Zb. Dovolací súd poukazuje na odôvodnenie rozhodnutia odvolacieho súdu, v ktorom odvolací súd konštatoval, že žalovanej neprislúcha ochrana pred zneužívaním spotrebiteľskej zmenky, keďže záväzok žalovanej nevznikol v súvislosti so spotrebiteľskou zmluvou, ale vznikol ex lege z titulu garančného účinku indosamentu. Keďže žalovaná spotrebiteľom nie je, bolo by v príkrom rozpore s dobrými mravmi, pokiaľ by sa úspešne domáhala nárokov na právnu ochranu, aké prislúchajú len subjektom, ktorí sú spotrebiteľmi.“
+
+<a name="judex-i-17"></a>
+
+**Čl. I § 17. Obrana proti pôvodnému veriteľovi.** V spore zo zabezpečovacej zmenky vystaviteľ už v odpore tvrdil, že peniaze nedostal ani on, ani dohodnutá tretia osoba. Krajský súd v Trenčíne posúdil túto obranu podľa obsahu ako námietku týkajúcu sa dôvodu vystavenia zmenky. Medzi účastníkmi pôžičky preto skúmal, či zabezpečená pohľadávka vôbec vznikla. Žalobca odovzdanie peňazí nepreukázal. Odvolací súd potvrdil zamietnutie žaloby. V tomto prípade išlo o vzťah priamo medzi účastníkmi pôžičky.
+
+*Krajský súd v Trenčíne, rozsudok z 22. marca 2023, [8CoZm/3/2022](https://obcan.justice.sk/content/public/item/7a065b52-6e1b-4ab6-b126-8c9208551a45), ECLI:SK:KSTN:2023:3118210488.1, výrok I a body 1.1, 28 až 32 a 35.*
+
+**Ktoré konanie majiteľa namietal avalista?** Najvyšší súd odlíšil vedomé konanie na škodu dlžníka pri nadobudnutí zmenky od neskoršieho postupu veriteľa. Avalista v konaní namietal, že pri vystavení ďalšej blankozmenky nebola pôvodná zničená ani mu ju neodovzdali. Takto vymedzená výhrada sa týkala neskorších udalostí. Podľa dovolacieho súdu by ani použitie čl. I § 17 neoprávňovalo avalistu uplatniť námietky patriace výlučne osobe, za ktorú sa zaručil. Dovolanie odmietol.
+
+*NS SR, uznesenie z 26. marca 2026, [3ObdoZ/1/2025](https://obcan.justice.sk/content/public/item/1d66e851-4be6-4a73-a52f-c3d6bd34d507), ECLI:SK:NSSR:2026:1517215423.1, výrok I a body 11 až 14.*
 
 ### § 18.
 

@@ -198,6 +198,10 @@ Ustanovenie súvisí s § 53 ods. 1 čl. I (pri doložke „bez trov“ sa sankc
 
 Príklad: Vystaviteľ pripojí doložku „bez protestu“. Majiteľ predloží zmenku na platenie, akceptant nezaplatí a majiteľ môže bez protestu žalovať vystaviteľa aj indosantov.
 
+**Dôkaz o nepredložení zmenky (čl. I ods. 2).** Druhý odporca namietal, že navrhovateľ nedoložil predchádzajúcu výzvu na plnenie. Okresný súd túto obranu posúdil ako námietku nepredloženia zmenky na platenie. Dôkazné bremeno pripísal dlžníkovi, ktorý na jej podporu nenavrhol žiadny dôkaz. Súd navyše v tejto veci považoval doručenie návrhu odporcovi za okamih predloženia zmenky.
+
+*Okresný súd Žilina, rozsudok zo dňa 20. 10. 2015, [38CbZm/13/2013](https://obcan.justice.sk/content/public/item/3d17a759-2fa0-418c-919a-527b4694388c), ECLI:SK:OSZA:2015:5112236130.6.*
+
 ### § 47.
 
 **Znenie predpisu:**
@@ -247,6 +251,16 @@ Rovnaký rozsah nároku má majiteľ aj voči prijímateľovi (§ 28 ods. 2 čl.
 Kogentne určená šesťpercentná sadzba je osobitosťou zmenkového práva; zabezpečuje jednotnosť nároku voči všetkým dlžníkom bez ohľadu na ich osobné pomery.
 
 Príklad: Zmenka na 20 000 eur nebola zaplatená a majiteľ žaluje po 100 dňoch od sročnosti. Môže žiadať 20 000 eur, 6 % ročne z tejto sumy za 100 dní, trovy protestu a odmenu 66,67 eura.
+
+**Čl. I § 48 ods. 1 body 2 a 4. Úrok a odmena v konkrétnom výroku.** Okresný súd Prešov uložil zmenkovému ručiteľovi zaplatiť zo sumy 33 437,79 eura úrok 6 % ročne a popri ňom odmenu 111,46 eura, ktorá zodpovedala tretine percenta zmenkovej sumy. Zmenka bola splatná 28. decembra 2017. Súd priznal úrok od 29. decembra 2017 do zaplatenia a v bode 21 to odôvodnil tým, že nasledujúci deň sa žalovaný dostal do omeškania.
+
+Pri čítaní výroku treba rozlíšiť tento dátum od formulácie bodu 2 „odo dňa sročnosti“. Odvolací súd rozsudok potvrdil. Najvyšší súd dovolanie odmietol pre neprípustnosť. Z jeho uznesenia preto nemožno vyvodiť, že vyriešil otázku začiatku úročenia.
+
+*Okresný súd Prešov, rozsudok z 18. mája 2021, [24CbZm/27/2018](https://obcan.justice.sk/content/public/item/bb11ae96-f77b-4725-9440-865e5798bfa6), ECLI:SK:OSPO:2021:8118217840.11, výrok I a body 14, 19 až 21.*
+
+*Krajský súd v Prešove, rozsudok z 13. januára 2022, [2CoZm/1/2021](https://obcan.justice.sk/content/public/item/05d8f9e9-8e27-46f9-98fb-b3fd2796bb2d), ECLI:SK:KSPO:2022:8118217840.2, výrok a body 1, 13 až 15, 19 až 21 a 32.*
+
+*NS SR, uznesenie z 7. júna 2023, [2Obdo/67/2022](https://obcan.justice.sk/content/public/item/55aaf8bf-8aa0-4907-bb92-194afc054cbb), ECLI:SK:NSSR:2023:8118217840.1, výrok I a body 1 až 3, 31, 46 až 49 a 52.*
 
 ### § 49.
 

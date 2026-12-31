@@ -44,6 +44,16 @@ Lehoty sú zákonné; zákon nepripúšťa ich predĺženie vystaviteľom ani sk
 
 Príklad: Šek vystavený v Bratislave 2. 3. a splatný v Košiciach musí byť predložený do 10. 3.
 
+<a name="judex-ii-29"></a>
+
+**Judikatúra — Predloženie šeku a predčasnosť exekúcie**
+
+Povinná dala banke príkaz už v deň právoplatnosti rozhodnutia a nasledujúci deň doručila bankový šek zástupcovi oprávneného. Oprávnený šek predložil banke na platenie. Ústavný súd z tohto postupu usúdil, že oprávnený prijal navrhnutý spôsob plnenia a musel očakávať úhradu. Hoci k splneniu záväzku došlo až po podaní návrhu na vykonanie exekúcie, za týchto okolností považoval návrh za predčasný. Zrušil obe napadnuté uznesenia a vec vrátil krajskému súdu.
+
+Nález uvádza § 29 ods. 2 bez označenia článku. Vec sa týkala šeku. Odsek 2 v čl. II upravuje lehoty na predloženie šeku vystaveného v inom štáte, než v ktorom je splatný. Záver o prijatí spôsobu plnenia vychádzal zo správania oprávneného. Z nálezu nevyplýva všeobecné pravidlo, že samotné odovzdanie šeku znamená splnenie dlhu.
+
+*ÚS SR, [III. ÚS 207/2010](https://www.ustavnysud.sk/docDownload/47966b0f-5478-4cf7-a49f-995546033449), nález z 25. 8. 2010, výroky 1 a 2 a odôvodnenie na s. 11 až 12.*
+
 ### § 30.
 
 **Znenie predpisu:**
